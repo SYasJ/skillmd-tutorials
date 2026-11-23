@@ -1,0 +1,18 @@
+diff --git a/weather.py b/weather.py
+--- a/weather.py
++++ b/weather.py
+@@ -1,9 +1,16 @@
+ import requests
++import time
+ 
+ def get_forecast(city):
+-    r = requests.get(f"https://api.example.com/forecast?city={city}")
+-    return r.json()
++    for attempt in range(3):
++        try:
++            r = requests.get(f"https://api.example.com/forecast?city={city}", timeout=5)
++            r.raise_for_status()
++            return r.json()
++        except requests.RequestException:
++            time.sleep(2 ** attempt)
++    raise RuntimeError(f"forecast failed for {city}")

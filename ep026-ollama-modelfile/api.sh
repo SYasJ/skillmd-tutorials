@@ -1,0 +1,1 @@
+curl -s http://localhost:11434/api/generate -d "$(jq -n --rawfile d sample.diff '{model:"commit-buddy", prompt:$d, think:false, stream:false}')" | jq -r '.response, "eval: \(.eval_count) tokens, total: \(.total_duration/1e9|floor) s"'

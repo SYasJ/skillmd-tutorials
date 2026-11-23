@@ -1,0 +1,2 @@
+FROM commit-buddy
+PARAMETER think false
