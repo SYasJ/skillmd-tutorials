@@ -32,6 +32,7 @@ Code, prompts and files from the hands-on tutorials on the **[skill.md](https://
 | 024 | 2026-11-16 | [Chrome DevTools MCP: It Found Our Bug. Then We Changed 4 Defaults](https://www.youtube.com/watch?v=NzN9ediRlvE) | [`ep024-chrome-devtools-mcp-real-test/`](ep024-chrome-devtools-mcp-real-test/) |
 | 025 | 2026-11-22 | [Ollama OCR Tutorial: Receipts to JSON Locally. It Skipped One Number](https://www.youtube.com/watch?v=2VSVu_ZFCh8) | [`ep025-ollama-ocr-receipts/`](ep025-ollama-ocr-receipts/) |
 | 026 | 2026-11-24 | [Ollama Modelfile Tutorial: It Silently Skipped 84% of My Prompt](https://www.youtube.com/watch?v=6qKcAVXFyXU) | [`ep026-ollama-modelfile/`](ep026-ollama-modelfile/) |
+| 027 | 2026-12-07 | [AI Math Proofs? A Mystery Sender Shared a 4.5 Million-Line Proof (story 2: Ollama exposure check)](https://www.youtube.com/watch?v=07XNzx0IMP0) | [`ep027-ollama-exposure-check/`](ep027-ollama-exposure-check/) |
 
 Each folder has its own README: what the video shows, every command and prompt in order, the files the AI produced (unedited), and the licenses of the tools and models used.
 
