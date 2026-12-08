@@ -1,0 +1,5 @@
+#!/bin/sh
+# ep028 · Save as .git/hooks/pre-commit in your repo, then: chmod +x .git/hooks/pre-commit
+# Blocks the commit (exit code 1) when Gitleaks finds a secret in the STAGED changes.
+# Needs gitleaks on your PATH (v8.19+ for the "git --pre-commit --staged" form).
+gitleaks git --pre-commit --staged --redact -v
