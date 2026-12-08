@@ -1,6 +1,6 @@
 # ep028 · API key leak check with Gitleaks (and why deleting a key is not enough)
 
-Video: **API Key Leak Check: Gitleaks Found My Deleted Key in Git History** — https://www.youtube.com/watch?v=pepRxvavnso (premieres 2026-12-08 17:00 UTC)
+Video: **API Key Leak Check: Gitleaks Found My Deleted Key in Git History** — https://www.youtube.com/watch?v=KXrWm0k9gCg (premieres 2026-12-08 17:00 UTC)
 Channel: skill.md (https://www.youtube.com/channel/UCMQcMb_sp9gmMCYzhHRaS8g)
 
 Everything below was run for real on a Mac (Intel, macOS) in a throwaway folder (`/tmp/gl`), with **Gitleaks 8.30.1**.
