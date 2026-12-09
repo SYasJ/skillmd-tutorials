@@ -35,6 +35,7 @@ Code, prompts and files from the hands-on tutorials on the **[skill.md](https://
 | 027 | 2026-12-07 | [AI Math Proofs? A Mystery Sender Shared a 4.5 Million-Line Proof (story 2: Ollama exposure check)](https://www.youtube.com/watch?v=07XNzx0IMP0) | [`ep027-ollama-exposure-check/`](ep027-ollama-exposure-check/) |
 | 028 | 2026-12-08 | [API Key Leak Check: Gitleaks Found My Deleted Key in Git History](https://www.youtube.com/watch?v=KXrWm0k9gCg) | [`ep028-gitleaks-api-key-leak-check/`](ep028-gitleaks-api-key-leak-check/) |
 | 029 | 2026-12-08 | [Claude Code Settings: Turn Off the Bug Reports Drafted From Your Chat (story 1: feedback drafts)](https://www.youtube.com/watch?v=KEdkIpjf8ZM) | [`ep029-claude-code-feedback-drafts/`](ep029-claude-code-feedback-drafts/) |
+| 030 | 2026-12-10 | [Cohere Transcribe 2: Free Offline Speech-to-Text. My Mac Said No](https://www.youtube.com/watch?v=0iPRjYExm6E) | [`ep030-cohere-transcribe-2-nano/`](ep030-cohere-transcribe-2-nano/) |
 
 Each folder has its own README: what the video shows, every command and prompt in order, the files the AI produced (unedited), and the licenses of the tools and models used.
 
